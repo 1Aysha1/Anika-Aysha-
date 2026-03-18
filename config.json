@@ -1,8 +1,8 @@
 {
-   "author": ["MahMUD"],
+   "author": ["1Aysa1"],
     "facebookAccount": {
-    "email": "mahmudx077@gmail.com",
-    "password": "",
+    "email": "",
+    "password": "@anika2011",
     "2FASecret": "",
     "i_user": "",
     "proxy": null,
@@ -15,7 +15,7 @@
   "notesLanguage": "change to your language with ISO 639-1 code, available languages: vi (Vietnamese), en (English)",
   "adminOnly": {
     "enable": false,
-    "ignoreCommand": []
+    "ignoreCommand": [?]
   },
 "adminBot": [
     "100037951718438"
